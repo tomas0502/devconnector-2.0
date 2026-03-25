@@ -1,4 +1,4 @@
-# DevConnector 2.0 - me vs you
+# DevConnector 2.0
 
 > Social network for developers
 
